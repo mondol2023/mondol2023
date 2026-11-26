@@ -65,10 +65,10 @@ Python • PHP • JavaScript • TypeScript • C • C++
 ## Featured Projects
 
 ### Banglabijoy2uni( legacy font converter and OCR extractor)
-React Js 19 + Nextjs 16 + Typescript + Firebase + Zod + Node.js +  Tailwindcss+ Motion + Three.js
+React Js 19 + Nextjs 16 + Typescript + Firebase + Zod + Node.js +  Tailwindcss + Animation + Motion + Three.js
 
 ### Webcrawler 
-Node.js + MongoDB Atlas + Express Js + React Js
+Node.js + MongoDB Atlas + Express Js + React Js + JWT
 
 ### E-commerce Platform
 Django + Redis + Celery + React                                    
