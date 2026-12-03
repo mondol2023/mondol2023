@@ -4,7 +4,7 @@
 
 # Abdullah Al Mamun
 
-Backend-Focused Full Stack Developer from Bangladesh 🇧🇩
+Backend-Focused Full Stack Web Developer from Bangladesh 🇧🇩
 
 I build scalable web applications, REST APIs, authentication systems, and database-driven platforms using Django, Laravel, Node.js, React, and Docker.
 
@@ -37,6 +37,7 @@ Currently focusing on scalable fullstack systems, API design and distributed app
 ![Django](https://img.shields.io/badge/Django-Expert-success)
 ![Laravel](https://img.shields.io/badge/Laravel-Expert-red)
 ![React](https://img.shields.io/badge/React-Advanced-blue)
+![Next.js 16](https://shields.io)
 ![TypeScript](https://img.shields.io/badge/TypeScript-Intermediate-blue)
 ![C](https://img.shields.io/badge/C-Intermediate-darkblue)
 ![C++](https://img.shields.io/badge/C%2B%2B-Intermediate-blue)
