@@ -16,7 +16,7 @@ Currently focusing on scalable fullstack systems, API design and distributed app
 
     👋 Hi, I’m Abdullah Al Mamun, a passionate Full Stack Web developer
     🧠 Skilled in backend development using Django and Express js
-    ⚡ Skilled in frontend development using React js ,HTML and CSS
+    ⚡ Skilled in frontend development using React js ,Next J's , HTML and CSS
     🔧 Also exploring Vue.js and Laravel  for full-stack projects
     ✉️ Contact me: abm20154@gmail.com
 
