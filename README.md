@@ -38,7 +38,7 @@ Currently focusing on scalable fullstack systems, API design and distributed app
 ![Laravel](https://img.shields.io/badge/Laravel-Expert-red)
 ![React](https://img.shields.io/badge/React-Advanced-blue)
 ![Next.js](https://img.shields.io/badge/Next.js%2016-Intermediate-black?logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-Intermediate-blue)
+![TypeScript](https://img.shields.io/badge/TypeScript-Advanced-blue)
 ![C](https://img.shields.io/badge/C-Intermediate-darkblue)
 ![C++](https://img.shields.io/badge/C%2B%2B-Intermediate-blue)
 ![PHP](https://img.shields.io/badge/PHP-Intermediate-purple)
