@@ -1,5 +1,3 @@
-
-
 ## Hi there 👋
 
 # Abdullah Al Mamun
@@ -36,7 +34,7 @@ Currently focusing on scalable fullstack systems, API design and distributed app
 ![CSS3](https://img.shields.io/badge/CSS3-Advanced-blue)
 ![Django](https://img.shields.io/badge/Django-Expert-success)
 ![Laravel](https://img.shields.io/badge/Laravel-Expert-red)
-![React](https://img.shields.io/badge/React-Advanced-blue)
+![React js](https://img.shields.io/badge/React-Advanced-blue)
 ![Next.js](https://img.shields.io/badge/Next.js%2016-Intermediate-black?logo=next.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-Advanced-blue)
 ![C](https://img.shields.io/badge/C-Intermediate-darkblue)
