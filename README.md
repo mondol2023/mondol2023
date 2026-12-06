@@ -52,10 +52,10 @@ Django • Laravel • Node.js • Express.js  • PHP
 React js • Vue.js  • Next.JS • TypeScript • TailwindCSS • HTML  • CSS
 
 ### Database
-PostgreSQL • MongoDB • MySQL
+PostgreSQL • MongoDB • MySQL • Firebase
 
 ### DevOps
-Docker • GitHub Actions • Linux
+Docker • GitHub Actions • Linux • Git
 
 ### Languages
 Python • PHP • JavaScript • TypeScript • C • C++
