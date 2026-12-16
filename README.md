@@ -6,7 +6,7 @@ Backend-Focused Full Stack Web Developer from Bangladesh 🇧🇩
 
 I build scalable web applications, REST APIs, authentication systems, and database-driven platforms using Django, Laravel, Node.js, React, Next.js and Docker.
 
-Currently focusing on scalable fullstack systems, API design and distributed applications.
+Currently focusing on scalable fullstack web  systems, API design and distributed applications.
 
 ---
 ---
