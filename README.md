@@ -63,7 +63,7 @@ Python • PHP • JavaScript • TypeScript • C • C++
 
 ## Featured Projects
 
-### Banglabijoy2uni( legacy font converter and OCR extractor)
+### Banglabijoy2uni( legacy Sutton/ANSI/Bijoy font converter and OCR extractor)
 React Js 19 + Nextjs 16 + Typescript + Firebase + Zod + Node.js +  Tailwindcss + Animation + Motion + Three.js
 
 ### Webcrawler 
