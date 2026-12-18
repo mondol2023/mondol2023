@@ -70,7 +70,7 @@ React Js 19 + Nextjs 16 + Typescript + Firebase + Zod + Node.js +  Tailwindcss +
 Node.js + MongoDB Atlas + Express Js + React Js + JWT
 
 ### E-commerce Platform
-Django + Redis + Celery + React                                    
+Django + Redis + Celery + React Js                                    
 
 ### Hospital Management System
 Node.js + Express + MongoDB + Redis + BullMQ
